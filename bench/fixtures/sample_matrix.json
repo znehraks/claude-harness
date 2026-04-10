@@ -1,0 +1,38 @@
+{
+  "name": "sample-local-model-eval",
+  "tasks": [
+    {
+      "id": "micro-read-001",
+      "level": "micro",
+      "prompt": "Read the target file and summarize its purpose."
+    },
+    {
+      "id": "bugfix-001",
+      "level": "single-file",
+      "prompt": "Fix the failing unit test in the target repository."
+    },
+    {
+      "id": "repo-issue-001",
+      "level": "repo",
+      "prompt": "Resolve the issue and update tests if needed."
+    }
+  ],
+  "models": [
+    {
+      "label": "proxy-claude-control",
+      "route": "anthropic/claude-sonnet-4-5"
+    },
+    {
+      "label": "proxy-qwen30b",
+      "route": "ollama/qwen3-coder:30b"
+    },
+    {
+      "label": "proxy-qwen32b",
+      "route": "ollama/qwen2.5-coder:32b"
+    },
+    {
+      "label": "proxy-qwen-next",
+      "route": "ollama/qwen3-coder-next"
+    }
+  ]
+}
